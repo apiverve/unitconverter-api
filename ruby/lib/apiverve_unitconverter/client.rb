@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Unitconverter::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ value: 100, from: "lb", to: "kg", precision: 2, conversions: true })
+    #   response = client.execute({ value: 100, from: "lb", to: "kg", precision: 4, conversions: true })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/unitconverter?utm_source=ruby&utm_medium=referral&utm_content=readme

@@ -1,7 +1,7 @@
 Unit Converter API
 ============
 
-Unit Converter converts values between 185 units across 23 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target unit codes to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
+Unit Converter converts values between 200 units across 24 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target units (codes such as lb or km/h, or everyday names such as pounds, mph or °F) to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-unitconverter.svg)](https://pypi.org/project/apiverve-unitconverter/)
@@ -47,7 +47,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 
@@ -91,7 +91,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 ```
@@ -165,7 +165,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 
@@ -192,7 +192,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 
@@ -232,7 +232,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 
@@ -264,7 +264,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 
@@ -285,7 +285,7 @@ query = {
     "value": 100,
     "from": "lb",
     "to": "kg",
-    "precision": 2,
+    "precision": 4,
     "conversions": true
 }
 

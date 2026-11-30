@@ -27,7 +27,7 @@ class UnitconverterAPIClient:
         "value": {"type": "number", "required": True},
         "from": {"type": "string", "required": True},
         "to": {"type": "string", "required": True},
-        "precision": {"type": "integer", "required": False, "min": 0, "max": 10, "default": 2},
+        "precision": {"type": "integer", "required": False, "min": 0, "max": 10},
         "conversions": {"type": "boolean", "required": False, "default": False}
     }
 

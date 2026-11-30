@@ -2,11 +2,12 @@ openapi: 3.0.4
 info:
   title: Unit Converter
   description: >-
-    Unit Converter converts values between 185 units across 23 measures, from
+    Unit Converter converts values between 200 units across 24 measures, from
     length, mass and volume to speed, pressure, data size, energy and electrical
-    units. Pass a numeric value with source and target unit codes to get the
-    converted result and unit abbreviations. On paid plans, precision sets the
-    decimal places and conversions=true adds the value in every unit of the same
+    units. Pass a numeric value with source and target units (codes such as lb
+    or km/h, or everyday names such as pounds, mph or °F) to get the converted
+    result and unit abbreviations. On paid plans, precision sets the decimal
+    places and conversions=true adds the value in every unit of the same
     measure.
   termsOfService: https://apiverve.com/terms/
   contact:
@@ -40,21 +41,27 @@ paths:
           schema:
             type: string
           required: true
-          description: The unit to convert from
+          description: >-
+            The unit to convert from: a code such as lb, km/h or C, or a common
+            name, plural or abbreviation such as pounds, lbs, mph, feet, tbsp or
+            °F (any casing)
           example: lb
         - name: to
           in: query
           schema:
             type: string
           required: true
-          description: The unit to convert to
+          description: The unit to convert to, in the same forms as from
           example: kg
         - name: precision
           in: query
           schema:
             type: integer
           required: false
-          description: Decimal places to round results to, between 0 and 10 (default 2)
+          description: >-
+            Decimal places to round results to, between 0 and 10. Without it,
+            results are rounded to 2 decimal places and results under 1 keep 4
+            significant figures
           example: 4
         - name: conversions
           in: query

@@ -17,19 +17,19 @@ namespace APIVerve.API.UnitConverter
         public double Value { get; set; }
 
         /// <summary>
-        /// The unit to convert from
+        /// The unit to convert from: a code such as lb, km/h or C, or a common name, plural or abbreviation such as pounds, lbs, mph, feet, tbsp or °F (any casing)
         /// </summary>
         [JsonProperty("from")]
         public string From { get; set; }
 
         /// <summary>
-        /// The unit to convert to
+        /// The unit to convert to, in the same forms as from
         /// </summary>
         [JsonProperty("to")]
         public string To { get; set; }
 
         /// <summary>
-        /// Decimal places to round results to, between 0 and 10 (default 2)
+        /// Decimal places to round results to, between 0 and 10. Without it, results are rounded to 2 decimal places and results under 1 keep 4 significant figures
         /// </summary>
         [JsonProperty("precision")]
         public int? Precision { get; set; }

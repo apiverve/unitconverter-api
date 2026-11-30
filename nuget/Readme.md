@@ -1,7 +1,7 @@
 Unit Converter API
 ============
 
-Unit Converter converts values between 185 units across 23 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target unit codes to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
+Unit Converter converts values between 200 units across 24 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target units (codes such as lb or km/h, or everyday names such as pounds, mph or °F) to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.UnitConverter.svg)](https://www.nuget.org/packages/APIVerve.API.UnitConverter)
@@ -63,7 +63,7 @@ class Program
             Value = 100,
             From = "lb",
             To = "kg",
-            Precision = 2,
+            Precision = 4,
             Conversions = true
         };
 
@@ -131,7 +131,7 @@ public class Example
             Value = 100,
             From = "lb",
             To = "kg",
-            Precision = 2,
+            Precision = 4,
             Conversions = true
         };
 
@@ -167,7 +167,7 @@ public class Example
             Value = 100,
             From = "lb",
             To = "kg",
-            Precision = 2,
+            Precision = 4,
             Conversions = true
         };
 
@@ -208,7 +208,7 @@ public class Example
             Value = 100,
             From = "lb",
             To = "kg",
-            Precision = 2,
+            Precision = 4,
             Conversions = true
         };
 
@@ -268,7 +268,7 @@ public class Example
             Value = 100,
             From = "lb",
             To = "kg",
-            Precision = 2,
+            Precision = 4,
             Conversions = true
         };
 
@@ -313,7 +313,7 @@ var queryOptions = new UnitConverterQueryOptions {
     Value = 100,
     From = "lb",
     To = "kg",
-    Precision = 2,
+    Precision = 4,
     Conversions = true
 };
 
@@ -343,7 +343,7 @@ var queryOptions = new UnitConverterQueryOptions {
     Value = 100,
     From = "lb",
     To = "kg",
-    Precision = 2,
+    Precision = 4,
     Conversions = true
 };
 
@@ -365,7 +365,7 @@ var queryOptions = new UnitConverterQueryOptions {
     Value = 100,
     From = "lb",
     To = "kg",
-    Precision = 2,
+    Precision = 4,
     Conversions = true
 };
 
@@ -381,7 +381,7 @@ var queryOptions = new UnitConverterQueryOptions {
     Value = 100,
     From = "lb",
     To = "kg",
-    Precision = 2,
+    Precision = 4,
     Conversions = true
 };
 

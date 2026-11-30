@@ -1,6 +1,6 @@
 # Unit Converter API - PHP Package
 
-Unit Converter converts values between 185 units across 23 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target unit codes to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
+Unit Converter converts values between 200 units across 24 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target units (codes such as lb or km/h, or everyday names such as pounds, mph or °F) to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
 
 ## Installation
 
@@ -31,7 +31,7 @@ $response = $client->execute([
     'value' => 100,
     'from' => 'lb',
     'to' => 'kg',
-    'precision' => 2,
+    'precision' => 4,
     'conversions' => true
 ]);
 
@@ -48,7 +48,7 @@ use APIVerve\Unitconverter\Exceptions\APIException;
 use APIVerve\Unitconverter\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['value' => 100, 'from' => 'lb', 'to' => 'kg', 'precision' => 2, 'conversions' => true]);
+    $response = $client->execute(['value' => 100, 'from' => 'lb', 'to' => 'kg', 'precision' => 4, 'conversions' => true]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());

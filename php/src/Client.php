@@ -15,7 +15,7 @@ use APIVerve\Unitconverter\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['value' => 100, 'from' => 'lb', 'to' => 'kg', 'precision' => 2, 'conversions' => true]);
+ * $response = $client->execute(['value' => 100, 'from' => 'lb', 'to' => 'kg', 'precision' => 4, 'conversions' => true]);
  * print_r($response);
  * ```
  *

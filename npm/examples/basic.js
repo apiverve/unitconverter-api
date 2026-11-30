@@ -18,7 +18,7 @@ var query = {
   value: 100,
   from: "lb",
   to: "kg",
-  precision: 2,
+  precision: 4,
   conversions: false
 };
 

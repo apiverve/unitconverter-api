@@ -112,6 +112,7 @@ class UnitconverterDataUnitdefinitionsFrom {
   String? system;
   String? singular;
   String? plural;
+  dynamic variant;
 
   UnitconverterDataUnitdefinitionsFrom({
     this.abbr,
@@ -119,6 +120,7 @@ class UnitconverterDataUnitdefinitionsFrom {
     this.system,
     this.singular,
     this.plural,
+    this.variant,
   });
 
   factory UnitconverterDataUnitdefinitionsFrom.fromJson(Map<String, dynamic> json) => UnitconverterDataUnitdefinitionsFrom(
@@ -127,6 +129,7 @@ class UnitconverterDataUnitdefinitionsFrom {
       system: json['system'],
       singular: json['singular'],
       plural: json['plural'],
+      variant: json['variant'],
     );
 }
 
@@ -136,6 +139,7 @@ class UnitconverterDataUnitdefinitionsTo {
   String? system;
   String? singular;
   String? plural;
+  dynamic variant;
 
   UnitconverterDataUnitdefinitionsTo({
     this.abbr,
@@ -143,6 +147,7 @@ class UnitconverterDataUnitdefinitionsTo {
     this.system,
     this.singular,
     this.plural,
+    this.variant,
   });
 
   factory UnitconverterDataUnitdefinitionsTo.fromJson(Map<String, dynamic> json) => UnitconverterDataUnitdefinitionsTo(
@@ -151,6 +156,7 @@ class UnitconverterDataUnitdefinitionsTo {
       system: json['system'],
       singular: json['singular'],
       plural: json['plural'],
+      variant: json['variant'],
     );
 }
 
@@ -163,6 +169,7 @@ class UnitconverterDataConversions {
   num? oz;
   num? lb;
   num? t;
+  num? st;
 
   UnitconverterDataConversions({
     this.mcg,
@@ -173,6 +180,7 @@ class UnitconverterDataConversions {
     this.oz,
     this.lb,
     this.t,
+    this.st,
   });
 
   factory UnitconverterDataConversions.fromJson(Map<String, dynamic> json) => UnitconverterDataConversions(
@@ -184,6 +192,7 @@ class UnitconverterDataConversions {
       oz: json['oz'],
       lb: json['lb'],
       t: json['t'],
+      st: json['st'],
     );
 }
 

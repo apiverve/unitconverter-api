@@ -1,6 +1,6 @@
 # Unit Converter API
 
-Unit Converter converts values between 200 units across 24 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target units (codes such as lb or km/h, or everyday names such as pounds, mph or °F) to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
+Unit Converter converts values between 204 units across 24 measures, from length, mass and volume to speed, pressure, data size, energy and electrical units. Pass a numeric value with source and target units (codes such as lb or km/h, or everyday names such as pounds, mph or °F) to get the converted result and unit abbreviations. On paid plans, precision sets the decimal places and conversions=true adds the value in every unit of the same measure.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/unitconverter.svg)](https://www.npmjs.com/package/@apiverve/unitconverter)
 
@@ -142,14 +142,16 @@ async function makeRequest() {
         "measure": "mass",
         "system": "imperial",
         "singular": "Pound",
-        "plural": "Pounds"
+        "plural": "Pounds",
+        "variant": null
       },
       "to": {
         "abbr": "kg",
         "measure": "mass",
         "system": "metric",
         "singular": "Kilogram",
-        "plural": "Kilograms"
+        "plural": "Kilograms",
+        "variant": null
       }
     },
     "conversions": {
@@ -157,10 +159,11 @@ async function makeRequest() {
       "mg": 45359200,
       "g": 45359.2,
       "kg": 45.36,
-      "mt": 0.05,
+      "mt": 0.04536,
       "oz": 1600,
       "lb": 100,
-      "t": 0.05
+      "t": 0.05,
+      "st": 7.14
     }
   }
 }

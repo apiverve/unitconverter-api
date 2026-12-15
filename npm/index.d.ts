@@ -39,6 +39,7 @@ declare module '@apiverve/unitconverter' {
       oz:  number | null;
       lb:  number | null;
       t:   number | null;
+      st:  number | null;
   }
   
   interface Result {
@@ -58,6 +59,7 @@ declare module '@apiverve/unitconverter' {
       system:   null | string;
       singular: null | string;
       plural:   null | string;
+      variant:  null;
   }
 
   export default class unitconverterWrapper {

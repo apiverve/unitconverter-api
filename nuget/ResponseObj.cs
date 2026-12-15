@@ -67,6 +67,9 @@ namespace APIVerve.API.UnitConverter
 
         [JsonProperty("t")]
         public double? T { get; set; }
+
+        [JsonProperty("st")]
+        public double? St { get; set; }
     }
 
     public partial class Result
@@ -106,6 +109,9 @@ namespace APIVerve.API.UnitConverter
 
         [JsonProperty("plural")]
         public string Plural { get; set; }
+
+        [JsonProperty("variant")]
+        public object Variant { get; set; }
     }
 
     public partial class Premium
